@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Sistem Administrasi Guru Terpadu - SMAN 1 Cilamaya",
+  "description": "Aplikasi administrasi pembelajaran terpadu berbasis web dan PWA untuk guru dan manajemen sekolah SMA Negeri 1 Cilamaya, Karawang dengan database cloud terpusat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
