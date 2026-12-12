@@ -23,8 +23,7 @@
       "target": [
         "nsis",
         "portable"
-      ],
-      "icon": "public/logo-sman1-cilamaya.jpg"
+      ]
     },
     "files": [
       "dist/**/*",
