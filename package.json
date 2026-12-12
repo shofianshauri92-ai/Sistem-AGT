@@ -21,9 +21,9 @@
     },
     "win": {
       "target": [
-        "nsis",
         "portable"
-      ]
+      ],
+      "sign": false
     },
     "files": [
       "dist/**/*",
